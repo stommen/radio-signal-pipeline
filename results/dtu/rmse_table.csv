@@ -1,0 +1,7 @@
+split,model,mean,std
+random,physics,9.27,0.13
+random,ml,2.9,0.08
+random,hybrid,2.85,0.1
+spatial,physics,9.84,1.73
+spatial,ml,5.69,0.69
+spatial,hybrid,5.76,1.54

@@ -1,0 +1,4 @@
+cell_id,freq_mhz,description
+64,811,"DTU LTE dataset, PCI 64 (811 MHz)"
+65,811,"DTU LTE dataset, PCI 65 (811 MHz)"
+302,2630,"DTU LTE dataset, PCI 302 (2630 MHz)"

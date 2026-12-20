@@ -1,0 +1,10 @@
+{
+  "rows_raw": 57586,
+  "dropped_missing": 0,
+  "dropped_rsrp_out_of_range": 348,
+  "dropped_nonpositive_distance": 0,
+  "dropped_bad_position": 0,
+  "dxdy_median_rel_error": 0.00031337858074213684,
+  "dxdy_consistent": true,
+  "rows_clean": 57238
+}
