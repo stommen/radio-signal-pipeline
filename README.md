@@ -134,8 +134,6 @@ tests/          15 pytest tests (schema, validation, known path-loss values, spl
 .github/workflows/tests.yml   CI: tests + an end-to-end synthetic run
 ```
 
-See [WALKTHROUGH.md](WALKTHROUGH.md) for the reasoning behind each design choice.
-
 ## References
 
 * Thrane & Christiansen, DTU LTE drive-test dataset, IEEE DataPort (2019), doi:10.21227/1xf4-eg98, CC BY 4.0.
